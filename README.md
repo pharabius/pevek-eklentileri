@@ -10,7 +10,6 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/pharabius/peve
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **AnimeTR.co emre** — https://animetr.co
 - **Emre Asya** — https://asyaanimeleri.top
 
-## Paketler
-- **Emre Asya**: emreasya
