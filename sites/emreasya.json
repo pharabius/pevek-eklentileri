@@ -5,9 +5,12 @@
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
   "types": ["TvSeries", "Anime"],
-  "iconUrl": "",
-  "version": 3,
-  "headers": {},
+  "iconUrl": "https://asyaanimeleri.top",
+  "version": 6,
+  "headers": {
+    "Referer": "https://asyaanimeleri.top/",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
   "search": {
     "url": "{mainUrl}/?s={query}",
     "method": "GET",
@@ -25,23 +28,23 @@
   "mainPage": [
     {
       "name": "Son Eklenenler",
-      "url": "{mainUrl}/page/{page}/",
-      "item": null
+      "url": "{mainUrl}/series/?page={page}&order=update",
+      "item": "div.listupd article"
+    },
+    {
+      "name": "Donghua",
+      "url": "{mainUrl}/series/?page={page}&type=donghua&order=update",
+      "item": "div.listupd article"
     },
     {
       "name": "AZ Liste",
       "url": "{mainUrl}/az-liste/page/{page}/",
-      "item": null
-    },
-    {
-      "name": "Seri Arama",
-      "url": "{mainUrl}/series/page/{page}/",
-      "item": null
+      "item": "div.listupd article"
     },
     {
       "name": "Şaşırt Beni!",
       "url": "{mainUrl}/random",
-      "item": null
+      "item": "div.listupd article"
     }
   ],
   "load": {
@@ -54,8 +57,8 @@
       "item": "div.eplister ul li",
       "href": "a@href",
       "name": "div.epl-title@text || a@text",
-      "season": null,
-      "episode": "div.epl-num@text",
+      "season": "1",
+      "episode": "div.epl-num@text~~(\\d+)",
       "seasonPages": null,
       "poster": null,
       "plot": null
@@ -65,33 +68,29 @@
     "actors": null,
     "trailer": null,
     "background": null,
-    "url": null,
+    "url": "{url}",
     "recommendations": {
       "item": "div.bixbox div.listupd article",
-      "title": null,
-      "href": null,
-      "poster": null
+      "title": "div.tt h2@text || a@title",
+      "href": "a@href",
+      "poster": "img@data-src || img@src"
     }
   },
   "links": {
     "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || div.player-embed iframe@src || div#pembed iframe@src",
-    "alternatives": null,
+    "alternatives": "select.mirror option@value || div.mobius select option@value",
     "videoRegex": [
       "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
       "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
       "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
       "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
       "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
-      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+      "fetch\\(\\s*[\"']([^\"'](?:playback|play|video|stream|stream|source|hls|m3u8|media)[^\"'])[\"']"
     ],
     "followDepth": 2,
-    "referer": null,
+    "referer": "https://asyaanimeleri.top/",
     "useExtractors": true,
-    "capturedHosts": [
-      "dismal-library.pro",
-      "fonts.googleapis.com",
-      "conventionalresponse.com"
-    ],
+    "capturedHosts": ["dismal-library.pro", "conventionalresponse.com"],
     "ajax": [],
     "prefer": [],
     "only": false,
