@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "id": "gemini",
+  "name": "gemini",
+  "sites": ["animetrcoemre", "emreasya", "animecixemre"],
+  "version": 1
+}
