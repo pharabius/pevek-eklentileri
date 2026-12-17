@@ -1,12 +1,14 @@
 {
-  "builtAt": "2026-12-17T15:14:25.973Z",
+  "builtAt": "2026-12-17T15:16:07.347Z",
   "repo": "pharabius/pevek-eklentileri",
-  "sites": 2,
-  "bundles": 0,
+  "sites": 3,
+  "bundles": 1,
   "cloudstreamModules": [
+    "AnimeciXEmre",
     "AnimeTRCoEmre",
-    "EmreAsya"
+    "EmreAsya",
+    "PharaPaket"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 3,
   "errors": []
 }

@@ -5,6 +5,27 @@
   "author": "pharabius",
   "scrapers": [
     {
+      "id": "animecixemre",
+      "name": "AnimeciX emre",
+      "description": "animecix.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.4",
+      "author": "pharabius",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animecixemre.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animecix.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "animetrcoemre",
       "name": "AnimeTR.co emre",
       "description": "animetr.co — Pêvek ile üretildi · Pêvek ile yapılmıştır",
