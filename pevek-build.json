@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-17T14:21:56.457Z",
+  "builtAt": "2026-12-17T14:24:20.246Z",
   "repo": "pharabius/pevek-eklentileri",
   "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "EmreAsyaAnimeleri"
+    "EmreAsya"
   ],
   "nuvioProviders": 1,
   "errors": []
