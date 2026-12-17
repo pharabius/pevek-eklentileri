@@ -11,3 +11,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (1)
 - Emre Asya — https://asyaanimeleri.top
+
+## Paketler
+- Emre Asya: emreasya
