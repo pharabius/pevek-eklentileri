@@ -6,9 +6,9 @@
   "scrapers": [
     {
       "id": "asyaanimeleri",
-      "name": "Asya Animeleri",
+      "name": "Emre Asya Animeleri",
       "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.3",
+      "version": "23.0.4",
       "author": "pharabius",
       "supportedTypes": [
         "tv"
