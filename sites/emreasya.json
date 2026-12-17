@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["TvSeries", "Anime"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -87,7 +87,11 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "dismal-library.pro",
+      "fonts.googleapis.com",
+      "conventionalresponse.com"
+    ],
     "ajax": [],
     "prefer": [],
     "only": false,
