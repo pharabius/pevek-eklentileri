@@ -1,22 +1,44 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-        "fileHash": "sha256-b8c9cc6f129231f2ba08ed6f6b728b4e20cf3993d4b61d64afc566b7e5c3efa3",
+        "fileHash": "sha256-93c7204badac7c4dce2c0b486ae83b2b397c07ee45b4f9519821ad7a8d71cff8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pevek-eklentileri",
-        "fileSize": 291712,
+        "fileSize": 291643,
         "status": 1,
         "language": "tr",
         "authors": [
             "pharabius"
         ],
         "tvTypes": [
-            "TvSeries"
+            "TvSeries",
+            "Anime"
         ],
-        "version": 23006,
-        "internalName": "EmreAsyaAnimeleri",
-        "description": "Emre Asya Animeleri (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/EmreAsyaAnimeleri.cs3",
-        "name": "EmreAsyaAnimeleri"
+        "version": 23003,
+        "internalName": "EmreAsya",
+        "description": "Emre Asya (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/EmreAsya.cs3",
+        "name": "EmreAsya"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+        "fileHash": "sha256-42a5e4010cc844a87341f8f7b0cbcb041e35568a0e3bbf359eb2b196e40980f1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/pharabius/pevek-eklentileri",
+        "fileSize": 291727,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "pharabius"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 23001,
+        "internalName": "EmreAsyaPaket",
+        "description": "1 siteli paket: Emre Asya \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/EmreAsyaPaket.cs3",
+        "name": "EmreAsyaPaket"
     }
 ]
