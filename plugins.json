@@ -41,21 +41,20 @@
         "name": "AnimeTRCoEmre"
     },
     {
-        "iconUrl": "https://asyaanimeleri.top",
-        "fileHash": "sha256-a937a901a2e2d1e5a79ecabb8ecb6b31458993f12cc8e28551373a804f7e5b1a",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+        "fileHash": "sha256-f5cbfd4f04e269c6011ca34f2f78fe89524d9f4d25ab7a6a9eb86edfb1d01509",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pevek-eklentileri",
-        "fileSize": 331920,
+        "fileSize": 331540,
         "status": 1,
         "language": "tr",
         "authors": [
             "pharabius"
         ],
         "tvTypes": [
-            "TvSeries",
-            "Anime"
+            "TvSeries"
         ],
-        "version": 28006,
+        "version": 28009,
         "internalName": "EmreAsya",
         "description": "Emre Asya (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/EmreAsya.cs3",
@@ -63,10 +62,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
-        "fileHash": "sha256-81305789694ce67da10513a0ca76e8cba81a34772079c5da3d918ef0a18799da",
+        "fileHash": "sha256-9ab129075ca960faf924d799bf11e74ec0cbba2989a002995e26923f743910d8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pevek-eklentileri",
-        "fileSize": 333417,
+        "fileSize": 333056,
         "status": 1,
         "language": "tr",
         "authors": [
