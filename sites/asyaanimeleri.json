@@ -4,9 +4,9 @@
   "name": "Emre Asya Animeleri",
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
-  "types": ["Anime"],
+  "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 4,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -66,12 +66,7 @@
     "trailer": null,
     "background": null,
     "url": null,
-    "recommendations": {
-      "item": "div.bixbox div.listupd article",
-      "title": null,
-      "href": null,
-      "poster": null
-    }
+    "recommendations": null
   },
   "links": {
     "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || div.player-embed iframe@src || div#pembed iframe@src",
