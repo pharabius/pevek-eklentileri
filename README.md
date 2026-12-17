@@ -9,6 +9,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (1)
 - Emre Asya — https://asyaanimeleri.top
-- Emre Asya Animeleri — https://asyaanimeleri.top
