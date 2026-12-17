@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "animetrcoemre",
-  "name": "AnimeTR.coemre",
+  "name": "AnimeTR.co emre",
   "mainUrl": "https://animetr.co",
   "lang": "tr",
   "types": ["TvSeries", "Anime"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/seriler?title={query}",
