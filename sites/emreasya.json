@@ -4,9 +4,9 @@
   "name": "Emre Asya",
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["TvSeries", "Anime"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
