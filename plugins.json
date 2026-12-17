@@ -41,11 +41,11 @@
         "name": "AnimeTRCoEmre"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-        "fileHash": "sha256-9cb90535ef1f180b09745194c67e4d5cba77c52a33eca1e14f215dee3278f66c",
+        "iconUrl": "https://asyaanimeleri.top",
+        "fileHash": "sha256-a937a901a2e2d1e5a79ecabb8ecb6b31458993f12cc8e28551373a804f7e5b1a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pevek-eklentileri",
-        "fileSize": 331554,
+        "fileSize": 331920,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -55,7 +55,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 28003,
+        "version": 28006,
         "internalName": "EmreAsya",
         "description": "Emre Asya (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/EmreAsya.cs3",
@@ -63,10 +63,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
-        "fileHash": "sha256-33b8d8dc64dcc21c0bff9625c457ed51e8024a43c5d87ba5e8fd2608106cd9d9",
+        "fileHash": "sha256-81305789694ce67da10513a0ca76e8cba81a34772079c5da3d918ef0a18799da",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pevek-eklentileri",
-        "fileSize": 333156,
+        "fileSize": 333417,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -77,9 +77,9 @@
             "Anime"
         ],
         "version": 28001,
-        "internalName": "PharaPaket",
+        "internalName": "GeminiPaket",
         "description": "3 siteli paket: AnimeTR.co emre, Emre Asya, AnimeciX emre \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/PharaPaket.cs3",
-        "name": "PharaPaket"
+        "url": "https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/GeminiPaket.cs3",
+        "name": "GeminiPaket"
     }
 ]
