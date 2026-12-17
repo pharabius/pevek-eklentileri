@@ -15,4 +15,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/
 - **Emre Asya** — https://asyaanimeleri.top
 
 ## Paketler
-- **Phara**: animetrcoemre, emreasya, animecixemre
+- **gemini**: animetrcoemre, emreasya, animecixemre
