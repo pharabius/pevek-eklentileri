@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "asyaanimeleri",
-  "name": "Asya Animeleri",
+  "name": "Emre Asya Animeleri",
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",

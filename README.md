@@ -10,4 +10,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler (1)
-- Asya Animeleri — https://asyaanimeleri.top
+- Emre Asya Animeleri — https://asyaanimeleri.top
