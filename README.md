@@ -12,3 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/
 ## Siteler
 - **Emre Asya** — https://asyaanimeleri.top
 
+## Paketler
+- **Emre Asya**: emreasya
